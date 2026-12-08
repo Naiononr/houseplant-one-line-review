@@ -10,7 +10,7 @@ from pathlib import Path
 
 ONE_LINER = (
     "Performance review, human: waters me like a rumor, apologizes with "
-    "sunlight, and wants a medal for keeping me 70% alive."
+    "sunlight, and still wants a medal for keeping me 70% alive."
 )
 
 
