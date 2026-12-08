@@ -4,7 +4,7 @@ Entry for the [make.fun bounty "Your Houseplant's One-Line Review of You"](https
 
 ## The one-liner
 
-> Performance review, human: waters me like a rumor, apologizes with sunlight, and wants a medal for keeping me 70% alive.
+> Performance review, human: waters me like a rumor, apologizes with sunlight, and still wants a medal for keeping me 70% alive.
 
 One line, in the houseplant's own voice: a performance review of its caretaker — honest about the watering, the light, and the neglect.
 
